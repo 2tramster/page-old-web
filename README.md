@@ -3,6 +3,6 @@
 Static copy of www.page.lv (December 2026).
 
 Status:
-- Copied: home, work, Rasēns, Gudrinieks, Toyota, Misc banners.
-- Missing: about-us, contacts, csdd-drink-drive, bmw-banners, js/compiled.js.
-- Images, fonts and compiled.js still load from www.page.lv. They break if the old hosting goes offline.
+- Copied: 27 pages (home, about us, contacts, work, 23 case pages), CSS and JS.
+- Missing case pages: dzintara-dziesmas, kodolins, rasa-creamcheese.
+- Images and fonts still load from www.page.lv. They break if the old hosting goes offline.
